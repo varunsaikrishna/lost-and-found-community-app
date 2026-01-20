@@ -118,17 +118,5 @@ Status badge + “Mark as Resolved” button for OPEN items
 
 
 
-4️⃣ Quick mental checklist
 
-
-✅ MySQL running
-
-
-✅ Backend running on 8080 (/api/items works)
-
-
-✅ Frontend running on 3000 (UI visible)
-
-
-If you tell me what error you hit at any step, I can debug it with you.
 
